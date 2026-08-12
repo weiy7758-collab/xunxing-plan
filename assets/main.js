@@ -66,7 +66,7 @@
     catch (e) { profiles = []; }
   }
 
-  const FILLS = ['#8A7FB5', '#C68B6E', '#7BA08B', '#B57B9B', '#6E8AB5', '#A083C9', '#5F9E8C', '#C98AA8'];
+  const FILLS = ['#C98F6F', '#B57E5F', '#D0A072', '#BF8578', '#A98C6E', '#D4A87C', '#C07E6A', '#B98A94'];
   const PHASE_TEXT = { searching: '寻星中', found: '已团圆' };
   const PHASE_LIVE = { searching: false, found: true };
 
