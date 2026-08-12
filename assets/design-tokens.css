@@ -1,0 +1,45 @@
+/* ==========================================================================
+   寻星计划 · design-tokens.css —— 全站设计"宪法"
+   只此一份，任何页面不得修改、不得绕过；改设计 = 改 tokens，不是改单个页面。
+   色板 ≤4 主色；正文对比度 ≥ 4.5:1；字体零 CDN（系统自带）。
+   ========================================================================== */
+
+:root {
+  /* —— 色板（夜空寻星：米白纸底 + 夜空深蓝 + 寻星暖橙）—— */
+  --paper:      #FFFBF5;   /* 温润米白 · 页面底 */
+  --paper-deep: #F7EEDD;   /* 稍深暖米 · 分区底 */
+  --ink:        #22304F;   /* 夜空深蓝 · 正文 */
+  --ink-soft:   rgba(34, 48, 79, .68);   /* 次要文字 */
+  --pri:        #2B4B93;   /* 品牌蓝 · 链接/边框/次级强调 */
+  --pri-soft:   rgba(43, 75, 147, .10);
+  --accent:     #F27A2F;   /* 寻星暖橙 · 按钮/CTA/星点 */
+  --accent-deep:#D9641A;   /* 暖橙按下态 */
+  --accent-soft:rgba(242, 122, 47, .13);
+
+  /* 夜空深色（仅用于 hero / 局部图形区，配白字，对比充足） */
+  --night:      #101B36;
+  --night-2:    #1C2E5E;
+  --star:       #FFD9A0;   /* 星光金 */
+  --star-soft:  rgba(255, 217, 160, .55);
+
+  /* 中性 */
+  --white:      #FFFFFF;
+  --line:       rgba(34, 48, 79, .14);
+  --line-soft:  rgba(34, 48, 79, .08);
+
+  /* 形状与层级 */
+  --radius:     16px;
+  --radius-sm:  10px;
+  --radius-pill:999px;
+  --shadow-sm:  0 4px 14px rgba(16, 27, 54, .08);
+  --shadow:     0 18px 48px rgba(16, 27, 54, .14);
+  --ring:       0 0 0 3px rgba(242, 122, 47, .25);
+
+  /* 字体（零 CDN · 系统自带） */
+  --font: 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB',
+          'Noto Sans CJK SC', system-ui, -apple-system, sans-serif;
+
+  /* 布局 */
+  --maxw: 1140px;
+  --header-h: 72px;
+}
