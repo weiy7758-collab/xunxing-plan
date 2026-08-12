@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="柔和的暖色晚霞">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F6E1CF"/>
+      <stop offset="1" stop-color="#FBEEE0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#sky)"/>
+
+  <!-- 暖日与光晕（轻） -->
+  <circle cx="1120" cy="690" r="190" fill="#E9742E" opacity=".16"/>
+  <circle cx="1120" cy="690" r="110" fill="#E9742E" opacity=".18"/>
+
+  <!-- 薄云带 -->
+  <g fill="#FFF8EF">
+    <path d="M0 260 Q 200 238 400 260 T 800 258 Q 1000 240 1200 262 T 1600 258 L 1600 268 Q 1000 252 0 268 Z" opacity=".55"/>
+    <path d="M0 520 Q 300 500 600 518 T 1200 516 Q 1400 502 1600 520 L 1600 530 Q 1000 512 0 530 Z" opacity=".45"/>
+    <path d="M0 760 Q 240 742 480 758 T 1000 756 Q 1300 744 1600 760 L 1600 770 L 0 770 Z" opacity=".35"/>
+  </g>
+
+  <!-- 飞鸟 -->
+  <g fill="none" stroke="#AD4A28" stroke-linecap="round" stroke-width="3">
+    <path d="M300 320c4-9 10-9 14 0 4-9 10-9 14 0" opacity=".4"/>
+    <path d="M360 336c3-7 8-7 11 0 3-7 8-7 11 0" opacity=".3"/>
+    <path d="M1040 200c4-9 10-9 14 0 4-9 10-9 14 0" opacity=".38"/>
+    <path d="M1095 214c3-7 8-7 11 0 3-7 8-7 11 0" opacity=".28"/>
+  </g>
+</svg>

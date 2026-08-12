@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="暖夜星空下的山坡与亮灯小屋">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2E2240"/>
+      <stop offset=".55" stop-color="#3C2D55"/>
+      <stop offset="1" stop-color="#46345F"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="rgba(255,221,178,.30)"/>
+      <stop offset="1" stop-color="rgba(255,221,178,0)"/>
+    </radialGradient>
+    <radialGradient id="warmGlow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="rgba(233,116,46,.32)"/>
+      <stop offset="1" stop-color="rgba(233,116,46,0)"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#sky)"/>
+
+  <circle cx="1260" cy="150" r="480" fill="url(#moonGlow)"/>
+  <circle cx="300" cy="800" r="560" fill="url(#warmGlow)"/>
+
+  <!-- 星点 -->
+  <g fill="#FFDDB2">
+    <circle cx="90" cy="110" r="3" opacity=".9"/>
+    <circle cx="220" cy="60" r="2" opacity=".6"/>
+    <circle cx="340" cy="150" r="2.4" opacity=".7"/>
+    <circle cx="470" cy="70" r="1.8" opacity=".55"/>
+    <circle cx="560" cy="180" r="2.6" opacity=".75"/>
+    <circle cx="690" cy="90" r="2" opacity=".6"/>
+    <circle cx="810" cy="170" r="3.2" opacity=".85"/>
+    <circle cx="940" cy="80" r="1.8" opacity=".55"/>
+    <circle cx="1080" cy="200" r="2.2" opacity=".65"/>
+    <circle cx="1450" cy="300" r="2" opacity=".5"/>
+    <circle cx="1500" cy="120" r="2.6" opacity=".7"/>
+    <circle cx="760" cy="250" r="1.6" opacity=".5"/>
+    <circle cx="200" cy="280" r="1.8" opacity=".55"/>
+    <circle cx="1180" cy="90" r="2" opacity=".6"/>
+    <circle cx="1330" cy="240" r="1.5" opacity=".45"/>
+    <circle cx="480" cy="280" r="1.6" opacity=".5"/>
+    <circle cx="60" cy="350" r="2.2" opacity=".6"/>
+    <circle cx="1540" cy="380" r="1.8" opacity=".5"/>
+    <circle cx="980" cy="300" r="1.5" opacity=".45"/>
+    <circle cx="620" cy="320" r="2" opacity=".55"/>
+  </g>
+
+  <!-- 四角星（品牌暖橙） -->
+  <g fill="#E9742E">
+    <g transform="translate(150,180) scale(.5)">
+      <path d="M20 7.5c1.1 0 1.6 5.4 3 6.8s5.4 1.9 5.4 3S26 19.7 24.6 21.1s-1.9 5.4-3 5.4-1.6-5.4-3-6.8S12 17.8 12 17.3s5.4-1.9 6.8-3S18.9 7.5 20 7.5z"/>
+    </g>
+    <g transform="translate(1010,70) scale(.62)">
+      <path d="M20 7.5c1.1 0 1.6 5.4 3 6.8s5.4 1.9 5.4 3S26 19.7 24.6 21.1s-1.9 5.4-3 5.4-1.6-5.4-3-6.8S12 17.8 12 17.3s5.4-1.9 6.8-3S18.9 7.5 20 7.5z"/>
+    </g>
+    <g transform="translate(1290,200) scale(.72)">
+      <path d="M20 7.5c1.1 0 1.6 5.4 3 6.8s5.4 1.9 5.4 3S26 19.7 24.6 21.1s-1.9 5.4-3 5.4-1.6-5.4-3-6.8S12 17.8 12 17.3s5.4-1.9 6.8-3S18.9 7.5 20 7.5z"/>
+    </g>
+    <g transform="translate(620,130) scale(.55)">
+      <path d="M20 7.5c1.1 0 1.6 5.4 3 6.8s5.4 1.9 5.4 3S26 19.7 24.6 21.1s-1.9 5.4-3 5.4-1.6-5.4-3-6.8S12 17.8 12 17.3s5.4-1.9 6.8-3S18.9 7.5 20 7.5z"/>
+    </g>
+  </g>
+
+  <!-- 月牙 -->
+  <g>
+    <circle cx="1330" cy="130" r="54" fill="#FFDDB2"/>
+    <circle cx="1348" cy="112" r="45" fill="#3C2D55"/>
+  </g>
+
+  <!-- 远山 -->
+  <path d="M0 650 Q 180 600 380 640 T 760 620 Q 980 600 1180 640 T 1600 620 L 1600 900 L 0 900 Z" fill="#251B38" opacity=".5"/>
+  <!-- 近山 -->
+  <path d="M0 760 Q 260 700 540 742 T 1020 720 Q 1280 700 1600 730 L 1600 900 L 0 900 Z" fill="#251B38"/>
+
+  <!-- 山坡亮灯小屋 -->
+  <g>
+    <g transform="translate(990,696)">
+      <path d="M0 18h60v26H0z" fill="#46345F"/>
+      <path d="M-4 18L30 2l34 16z" fill="#3C2D55"/>
+      <rect x="12" y="30" width="12" height="14" fill="#FFDDB2" opacity=".95"/>
+      <rect x="34" y="30" width="12" height="14" fill="#FFDDB2" opacity=".95"/>
+    </g>
+    <g transform="translate(1260,680) scale(.8)">
+      <path d="M0 18h60v26H0z" fill="#3C2D55"/>
+      <path d="M-4 18L30 2l34 16z" fill="#46345F"/>
+      <rect x="12" y="30" width="12" height="14" fill="#FFDDB2" opacity=".9"/>
+      <rect x="34" y="30" width="12" height="14" fill="#E9742E" opacity=".9"/>
+    </g>
+    <g transform="translate(520,714) scale(.7)">
+      <path d="M0 18h60v26H0z" fill="#3C2D55"/>
+      <path d="M-4 18L30 2l34 16z" fill="#46345F"/>
+      <rect x="12" y="30" width="12" height="14" fill="#E9742E" opacity=".85"/>
+      <rect x="34" y="30" width="12" height="14" fill="#FFDDB2" opacity=".85"/>
+    </g>
+  </g>
+
+  <!-- 小屋暖光晕 -->
+  <circle cx="1020" cy="700" r="110" fill="#E9742E" opacity=".14"/>
+  <circle cx="520" cy="720" r="80" fill="#E9742E" opacity=".10"/>
+</svg>

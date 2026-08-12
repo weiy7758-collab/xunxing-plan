@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <!-- 透明底：仅用于在深色区域叠加星点与光斑 -->
+
+  <g fill="#FFDDB2">
+    <circle cx="120" cy="90" r="3" opacity=".8"/>
+    <circle cx="260" cy="160" r="2" opacity=".55"/>
+    <circle cx="420" cy="70" r="2.6" opacity=".7"/>
+    <circle cx="600" cy="200" r="1.8" opacity=".5"/>
+    <circle cx="760" cy="90" r="3.4" opacity=".85"/>
+    <circle cx="920" cy="180" r="2.2" opacity=".6"/>
+    <circle cx="1060" cy="60" r="2.8" opacity=".75"/>
+    <circle cx="1240" cy="170" r="1.8" opacity=".5"/>
+    <circle cx="1400" cy="90" r="3" opacity=".8"/>
+    <circle cx="1520" cy="220" r="2" opacity=".55"/>
+    <circle cx="340" cy="300" r="1.6" opacity=".45"/>
+    <circle cx="700" cy="330" r="1.8" opacity=".5"/>
+    <circle cx="1120" cy="300" r="1.5" opacity=".4"/>
+    <circle cx="180" cy="420" r="1.8" opacity=".45"/>
+    <circle cx="1460" cy="420" r="1.6" opacity=".4"/>
+  </g>
+
+  <!-- 光斑（同心圆晕） -->
+  <g fill="none" stroke="#FFDDB2" stroke-width="1">
+    <circle cx="520" cy="120" r="7" opacity=".5"/>
+    <circle cx="520" cy="120" r="12" opacity=".3"/>
+    <circle cx="980" cy="240" r="8" opacity=".5"/>
+    <circle cx="980" cy="240" r="14" opacity=".3"/>
+    <circle cx="1340" cy="320" r="6" opacity=".5"/>
+    <circle cx="1340" cy="320" r="11" opacity=".3"/>
+    <circle cx="200" cy="250" r="6" opacity=".4"/>
+    <circle cx="200" cy="250" r="10" opacity=".25"/>
+  </g>
+
+  <g fill="#E9742E">
+    <g transform="translate(820,120) scale(.5)">
+      <path d="M20 7.5c1.1 0 1.6 5.4 3 6.8s5.4 1.9 5.4 3S26 19.7 24.6 21.1s-1.9 5.4-3 5.4-1.6-5.4-3-6.8S12 17.8 12 17.3s5.4-1.9 6.8-3S18.9 7.5 20 7.5z"/>
+    </g>
+  </g>
+</svg>

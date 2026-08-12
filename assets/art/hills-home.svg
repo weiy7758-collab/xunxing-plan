@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="夜色下的群山与亮灯村庄">
+  <defs>
+    <radialGradient id="warmGlow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="rgba(233,116,46,.20)"/>
+      <stop offset="1" stop-color="rgba(233,116,46,0)"/>
+    </radialGradient>
+  </defs>
+
+  <!-- 星点（稀疏，供文字叠放） -->
+  <g fill="#FFDDB2">
+    <circle cx="160" cy="130" r="2.6" opacity=".8"/>
+    <circle cx="330" cy="70" r="1.8" opacity=".55"/>
+    <circle cx="520" cy="180" r="2.2" opacity=".65"/>
+    <circle cx="760" cy="110" r="3" opacity=".85"/>
+    <circle cx="980" cy="200" r="1.8" opacity=".5"/>
+    <circle cx="1180" cy="90" r="2.4" opacity=".7"/>
+    <circle cx="1360" cy="170" r="2" opacity=".6"/>
+    <circle cx="1480" cy="80" r="1.6" opacity=".5"/>
+    <circle cx="900" cy="300" r="1.6" opacity=".45"/>
+    <circle cx="240" cy="300" r="1.8" opacity=".5"/>
+    <circle cx="620" cy="300" r="1.5" opacity=".4"/>
+    <circle cx="1400" cy="320" r="1.6" opacity=".45"/>
+  </g>
+
+  <g fill="#E9742E">
+    <g transform="translate(700,140) scale(.6)">
+      <path d="M20 7.5c1.1 0 1.6 5.4 3 6.8s5.4 1.9 5.4 3S26 19.7 24.6 21.1s-1.9 5.4-3 5.4-1.6-5.4-3-6.8S12 17.8 12 17.3s5.4-1.9 6.8-3S18.9 7.5 20 7.5z"/>
+    </g>
+    <g transform="translate(1250,120) scale(.5)">
+      <path d="M20 7.5c1.1 0 1.6 5.4 3 6.8s5.4 1.9 5.4 3S26 19.7 24.6 21.1s-1.9 5.4-3 5.4-1.6-5.4-3-6.8S12 17.8 12 17.3s5.4-1.9 6.8-3S18.9 7.5 20 7.5z"/>
+    </g>
+  </g>
+
+  <!-- 远山 -->
+  <path d="M0 620 Q 200 570 420 610 T 860 600 Q 1100 580 1300 620 T 1600 600 L 1600 900 L 0 900 Z" fill="#3C2D55" opacity=".55"/>
+  <!-- 近山 -->
+  <path d="M0 730 Q 300 670 620 710 T 1100 700 Q 1350 680 1600 715 L 1600 900 L 0 900 Z" fill="#251B38"/>
+
+  <circle cx="500" cy="560" r="220" fill="url(#warmGlow)"/>
+
+  <!-- 亮灯村庄 -->
+  <g>
+    <g transform="translate(470,690)">
+      <path d="M0 16h54v24H0z" fill="#3C2D55"/>
+      <path d="M-4 16L27 2l31 14z" fill="#46345F"/>
+      <rect x="10" y="26" width="11" height="14" fill="#FFDDB2" opacity=".95"/>
+      <rect x="31" y="26" width="11" height="14" fill="#E9742E" opacity=".9"/>
+    </g>
+    <g transform="translate(560,700) scale(.72)">
+      <path d="M0 16h54v24H0z" fill="#3C2D55"/>
+      <path d="M-4 16L27 2l31 14z" fill="#46345F"/>
+      <rect x="10" y="26" width="11" height="14" fill="#E9742E" opacity=".85"/>
+      <rect x="31" y="26" width="11" height="14" fill="#FFDDB2" opacity=".85"/>
+    </g>
+    <g transform="translate(1010,676)">
+      <path d="M0 16h54v24H0z" fill="#3C2D55"/>
+      <path d="M-4 16L27 2l31 14z" fill="#46345F"/>
+      <rect x="10" y="26" width="11" height="14" fill="#FFDDB2" opacity=".9"/>
+      <rect x="31" y="26" width="11" height="14" fill="#FFDDB2" opacity=".9"/>
+    </g>
+    <g transform="translate(1120,696) scale(.68)">
+      <path d="M0 16h54v24H0z" fill="#3C2D55"/>
+      <path d="M-4 16L27 2l31 14z" fill="#46345F"/>
+      <rect x="10" y="26" width="11" height="14" fill="#E9742E" opacity=".9"/>
+      <rect x="31" y="26" width="11" height="14" fill="#E9742E" opacity=".85"/>
+    </g>
+    <g transform="translate(1330,690) scale(.6)">
+      <path d="M0 16h54v24H0z" fill="#3C2D55"/>
+      <path d="M-4 16L27 2l31 14z" fill="#46345F"/>
+      <rect x="10" y="26" width="11" height="14" fill="#FFDDB2" opacity=".85"/>
+      <rect x="31" y="26" width="11" height="14" fill="#E9742E" opacity=".85"/>
+    </g>
+  </g>
+</svg>
